@@ -6,5 +6,5 @@ WIKI, README 문서를 통해 개념 설명 및 실제 코드를 통해 학습�
 
 
 ### Socket Programming
-[소켓 프로그래밍](Socket_Programming)
+[소켓 프로그래밍](Socket-Programming)
 
