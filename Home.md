@@ -1,4 +1,4 @@
-👋 Welcome to the spring_study wiki!
+👋 Welcome to the wiki!
 
 위 프로젝트는 Java, Spring 뿐만 아니라 여러 OS 지식을 학습하기 위해 만들었습니다.
 
