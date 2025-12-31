@@ -185,3 +185,14 @@ class ProductRepositoryTest {
 
 ## CI Pipeline
 이제 CI 환경에서도 TestContainer가 동작하는지 확인하였습니다.
+
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/e8ac3162-a301-42f3-8adc-1f5fb29d0325" />
+
+CI 환경에서도 정상적으로 테스트가 성공했음을 확인하였습니다.
+
+# 마무리
+TestContainer를 사용하여 개발 환경과 CI 환경에서 테스트 코드를 통과하는 것을 확인하였습니다.
+
+하지만 장점만 있는 것은 아닙니다.
+
+바로 테스트 속도가 매우 느려진다는 단점이 존재하는데요, 이는 테스트 컨테이너를 재사용하는 등 여러 방법을 통해 해결 방법을 찾아야 합니다.
